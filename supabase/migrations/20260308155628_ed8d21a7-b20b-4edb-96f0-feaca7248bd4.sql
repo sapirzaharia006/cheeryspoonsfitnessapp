@@ -1,0 +1,1 @@
+ALTER TABLE public.workouts_logs ADD COLUMN IF NOT EXISTS performance_data jsonb;

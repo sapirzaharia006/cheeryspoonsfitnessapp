@@ -1,0 +1,16 @@
+project_id = "xipdbsqthiqayvnjkiap"
+
+[functions.ai-coach]
+verify_jwt = false
+
+[functions.generate-workout]
+verify_jwt = false
+
+[functions.invite-client]
+verify_jwt = false
+
+[functions.invite-trainer]
+verify_jwt = false
+
+[functions.swap-exercise]
+verify_jwt = false
